@@ -1,0 +1,230 @@
+{
+  "roomId": "sess-446b8df0b26848b4",
+  "slots": [
+    {
+      "id": "slot-01",
+      "slotNumber": "SLOT 01",
+      "title": "Aurora X-1 Planar Studio Headset",
+      "category": "Audio Hardware",
+      "imageUrl": "/src/assets/images/kentok_slot_headset_1797198918492.jpg",
+      "startingBid": 100,
+      "currentBid": 0,
+      "minIncrement": 20,
+      "bidCount": 0,
+      "leadingBidder": null,
+      "leadingAvatarUrl": null,
+      "leadingComment": null,
+      "status": "live",
+      "durationSeconds": 90
+    },
+    {
+      "id": "slot-02",
+      "slotNumber": "SLOT 02",
+      "title": "Velocia Obsidian Violet High-Top",
+      "category": "Limited Footwear",
+      "imageUrl": "/src/assets/images/kentok_slot_sneaker_1797198919146.jpg",
+      "startingBid": 300,
+      "currentBid": 0,
+      "minIncrement": 25,
+      "bidCount": 0,
+      "leadingBidder": null,
+      "leadingAvatarUrl": null,
+      "leadingComment": null,
+      "status": "queued",
+      "durationSeconds": 90
+    },
+    {
+      "id": "slot-03",
+      "slotNumber": "SLOT 03",
+      "title": "Chronos Matte Skeleton Tourbillon",
+      "category": "Timepieces",
+      "imageUrl": "/src/assets/images/kentok_slot_watch_1797198920027.jpg",
+      "startingBid": 1200,
+      "currentBid": 0,
+      "minIncrement": 50,
+      "bidCount": 0,
+      "leadingBidder": null,
+      "leadingAvatarUrl": null,
+      "leadingComment": null,
+      "status": "queued",
+      "durationSeconds": 120
+    },
+    {
+      "id": "slot-04",
+      "slotNumber": "SLOT 04",
+      "title": "K-75 Lavender Gasket Mechanical Deck",
+      "category": "Custom Keyboards",
+      "imageUrl": "/src/assets/images/kentok_slot_keyboard_1797198919706.jpg",
+      "startingBid": 260,
+      "currentBid": 0,
+      "minIncrement": 15,
+      "bidCount": 0,
+      "leadingBidder": null,
+      "leadingAvatarUrl": null,
+      "leadingComment": null,
+      "status": "queued",
+      "durationSeconds": 90
+    },
+    {
+      "id": "slot-05",
+      "slotNumber": "SLOT 05",
+      "title": "Prism DAC Balanced Desktop Amp",
+      "category": "Audio Hardware",
+      "startingBid": 340,
+      "currentBid": 0,
+      "minIncrement": 20,
+      "bidCount": 0,
+      "leadingBidder": null,
+      "leadingAvatarUrl": null,
+      "leadingComment": null,
+      "status": "queued",
+      "durationSeconds": 120
+    }
+  ],
+  "activeSlotId": "slot-01",
+  "comments": [],
+  "winners": [],
+  "vouches": [],
+  "blockedUsers": [],
+  "settings": {
+    "currencySymbol": "c",
+    "defaultDurationSeconds": 90,
+    "noMinimum": true,
+    "snipeDelaySeconds": 15,
+    "tieCheckSeconds": 0,
+    "tieSnipeBonusSeconds": 15,
+    "autoLockOnZero": true,
+    "autoBlockForeignBidders": false,
+    "blockAntiVouchComments": false,
+    "allowedCountries": [
+      "ALL"
+    ],
+    "bidKeywords": [
+      "mine",
+      "steal",
+      "bid",
+      "grab",
+      "lock",
+      "g"
+    ],
+    "allowNumericOnlyBids": true,
+    "giftsQualifyForBids": true,
+    "minGiftValue": 1,
+    "giftFilterMode": "all",
+    "qualifyingGifts": [],
+    "giftValueOverrides": {},
+    "giftExtensionTiers": [
+      {
+        "minValue": 500,
+        "addSeconds": 30
+      },
+      {
+        "minValue": 100,
+        "addSeconds": 15
+      },
+      {
+        "minValue": 30,
+        "addSeconds": 10
+      },
+      {
+        "minValue": 10,
+        "addSeconds": 5
+      }
+    ],
+    "giftExtendMode": "always_when_running",
+    "baseTheme": "gold",
+    "snipeTheme": "crimson",
+    "snipeActionMode": "theme",
+    "baseMediaUrl": null,
+    "baseMediaType": null,
+    "snipeMediaUrl": null,
+    "snipeMediaType": null,
+    "overlayTitle": "KENTOK"
+  },
+  "secondsLeft": 90,
+  "timerRunning": false,
+  "snipeActive": false,
+  "snipeCount": 0,
+  "tieActive": false,
+  "tiePendingSeconds": 0,
+  "tieAmount": 0,
+  "tieBidders": [],
+  "lastGiftBonus": null,
+  "lastQualifyingGift": null,
+  "tiktok": {
+    "status": "disconnected",
+    "username": "",
+    "creatorDisplayName": null,
+    "creatorRegion": null,
+    "roomTitle": null,
+    "roomId": null,
+    "viewerCount": 0,
+    "error": null,
+    "errorCode": null,
+    "connectedAt": null,
+    "connectedAtIso": null,
+    "lastEventAt": null,
+    "lastEventSummary": null,
+    "receivedEventsCount": 0,
+    "reconnectAttempt": 0,
+    "signingKeyConfigured": true,
+    "resolutionSource": null,
+    "diagnostics": [
+      {
+        "id": "auth_initiated",
+        "stageNumber": 1,
+        "label": "TikTok authorization initiated",
+        "status": "pending",
+        "detail": "Waiting..."
+      },
+      {
+        "id": "auth_completed",
+        "stageNumber": 2,
+        "label": "Authorization completed",
+        "status": "pending",
+        "detail": "Waiting..."
+      },
+      {
+        "id": "identity_verified",
+        "stageNumber": 3,
+        "label": "Account identity verified",
+        "status": "pending",
+        "detail": "Waiting..."
+      },
+      {
+        "id": "room_resolved",
+        "stageNumber": 4,
+        "label": "LIVE room resolved",
+        "status": "pending",
+        "detail": "Waiting..."
+      },
+      {
+        "id": "provider_initialized",
+        "stageNumber": 5,
+        "label": "Event provider initialized",
+        "status": "pass",
+        "detail": "EulerStream managed provider selected (server API key active)"
+      },
+      {
+        "id": "stream_connected",
+        "stageNumber": 6,
+        "label": "LIVE stream connected",
+        "status": "pending",
+        "detail": "Waiting..."
+      },
+      {
+        "id": "events_received",
+        "stageNumber": 7,
+        "label": "Real events received",
+        "status": "pending",
+        "detail": "Waiting..."
+      }
+    ],
+    "accountAuthStatus": "disconnected",
+    "accountAuthError": null,
+    "account": null,
+    "connectionMethod": "eulerstream",
+    "oauthConfigured": false,
+    "callbackUri": "https://ais-dev-npaham47nmiyl7dqedaagk-417042671576.asia-east1.run.app/auth/callback"
+  }
+}
